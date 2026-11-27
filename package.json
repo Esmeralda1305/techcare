@@ -1,0 +1,32 @@
+{
+  "name": "techcare",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PWA de diagnóstico y solución de problemas tecnológicos",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs --watch",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/unit/*.test.ts",
+    "test:e2e": "npm run build && node tests/e2e/e2e.mjs",
+    "icons": "node scripts/icons.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "sharp": "0.35.4",
+    "tsx": "4.23.12",
+    "typescript": "6.0.3"
+  }
+}

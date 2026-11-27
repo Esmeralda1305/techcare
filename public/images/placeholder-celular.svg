@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#e8f2ff"/><rect x="14" y="14" width="772" height="472" rx="14" fill="none" stroke="#4f9cf9" stroke-width="3" stroke-dasharray="14 10"/>
+<g fill="none" stroke="#12386e" stroke-width="10" stroke-linecap="round"><rect x="325" y="60" width="150" height="280" rx="26"/><path d="M380 308h40"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#0b2447"><text x="400" y="410" font-size="34" font-weight="700">AGREGA TU IMAGEN</text>
+<text x="400" y="452" font-size="28">images/celular.jpg (800 × 500)</text></g></svg>

@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "TechCare - Diagnóstico tecnológico",
+  "short_name": "TechCare",
+  "description": "Diagnostica y soluciona problemas de celulares, computadoras y tablets, incluso sin conexión.",
+  "lang": "es-MX",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b2447",
+  "theme_color": "#0b2447",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/movil.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Inicio en celular" },
+    { "src": "screenshots/escritorio.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Inicio en computadora" }
+  ],
+  "shortcuts": [
+    { "name": "Nuevo diagnóstico", "url": "./#/diagnostico", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Historial", "url": "./#/historial", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Guías", "url": "./#/guias", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

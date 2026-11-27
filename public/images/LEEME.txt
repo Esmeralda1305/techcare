@@ -1,0 +1,18 @@
+TUS IMÁGENES
+
+1. Copia tu imagen en esta carpeta (public/images) con uno de estos nombres:
+
+   hero          -> imagen principal de la pantalla de inicio
+   celular       -> tarjeta "Celular"
+   computadora   -> tarjeta "Computadora"
+   tablet        -> tarjeta "Tablet"
+   consejos      -> encabezado de "Consejos"
+
+   Formatos: .jpg, .jpeg, .png o .webp   (ejemplo: celular.jpg, en minúsculas)
+   Tamaño recomendado: 800 x 500 píxeles, menos de 300 KB.
+
+2. Ejecuta:  npm run build
+   La compilación usa tu imagen en lugar del marcador y la guarda para uso sin conexión.
+
+No borres los archivos placeholder-*.svg.
+Usa imágenes propias o con licencia que permita utilizarlas.
