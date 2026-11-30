@@ -14,4 +14,5 @@ export const TIPS: Tip[] = [
   { id: 't10', category: 'Cuidado', title: 'Limpieza correcta', text: 'Limpia la pantalla con microfibra. No rocíes líquidos directamente sobre el equipo.' },
   { id: 't11', category: 'Cuidado', title: 'Respalda tus archivos', text: 'Guarda copias en la nube o en un disco externo y comprueba que se puedan abrir.' },
   { id: 't12', category: 'Cuidado', title: 'Ventilación libre', text: 'No uses la laptop sobre cobijas o cojines que tapen las rejillas.' },
+  { id: 't13', category: 'Cuidado', title: 'Alargar la vida útil ', text: 'Evitar el sobrecalentamiento y cuidar la batería' },
 ];
