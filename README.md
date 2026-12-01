@@ -3,9 +3,10 @@
 Aplicación Web Progresiva (PWA) para diagnosticar y solucionar problemas de celulares, computadoras y tablets.
 Proyecto final de **Aplicaciones Web Progresivas** (Ingeniería en Desarrollo y Gestión de Software, 2026).
 
-- **URL pública:** _(pega aquí tu enlace HTTPS después de publicar)_
-- **Repositorio:** _(pega aquí tu enlace de GitHub)_
-- **Equipo:** _(nombres de los 3 o 4 integrantes)_
+- **URL pública:** https://esmeralda1305.github.io/techcare/
+- **Repositorio:**  https://github.com/esmeralda1305/techcare
+- **Equipo:** Esmeralda De La Cruz Sandoval,
+Ronaldo Vazquez Gonzalez, Josue Nahum Navarro Nuñez
 
 ## Funciones
 
