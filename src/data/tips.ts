@@ -16,4 +16,5 @@ export const TIPS: Tip[] = [
   { id: 't12', category: 'Cuidado', title: 'Ventilación libre', text: 'No uses la laptop sobre cobijas o cojines que tapen las rejillas.' },
   { id: 't13', category: 'Cuidado', title: 'Alargar la vida útil ', text: 'Evitar el sobrecalentamiento y cuidar la batería' },
   { id: 't14', category: 'Cuidado', title: 'Alargar la vida útil ', text: 'Evitar el sobrecalentamiento y cuidar la batería' },
+  { id: 't15', category: 'Batería', title: 'Cargadores confiables', text: 'Usa cargadores y cables originales o certificados.' },
 ];
