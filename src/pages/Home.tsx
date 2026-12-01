@@ -10,7 +10,7 @@ export function Home() {
       <section className="hero">
         <div>
           <p className="eyebrow">Soporte técnico en tu bolsillo</p>
-          <h1>Diagnostica y resuelve fallas de tus dispositivos</h1>
+          <h1>Resuelve problemas para exentar la materia</h1>
           <p>Responde unas preguntas y obtén las causas más probables con soluciones paso a paso, incluso sin internet.</p>
           <div className="actions">
             <a className="btn" href="#/diagnostico">Iniciar diagnóstico <Icon name="arrow" size={18} /></a>
